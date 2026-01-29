@@ -1,0 +1,204 @@
+nav{ 
+    width: 90%;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10%;
+    background: transparent;
+
+    }
+    :root{
+        --primary-color: #33bd39;
+    }
+    nav .logo a{ 
+        font-size: 28px;
+        font-weight: 800;
+        display: flex;
+       
+        color: #1e1e1e;
+    
+        }
+        nav ul li{
+            display: inline-block;
+            margin: 0 14px;
+        }
+        nav ul li{
+            
+            font-size: 16px;
+            font-weight: 500;
+            color: #1e1e1e;
+            position: relative;
+        }
+        nav ul li a{
+            font-weight: 500;
+            color: #1e1e1e;
+            position: relative;
+        }
+        nav ul li a::after{
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            height: 6px;
+            width: 100%;
+            color: #1e1e1e;
+            opacity: .4;
+            background-color: var(--primary-color);
+            z-index: -1;
+        }
+        nav ul li a:hover:after {
+            
+            opacity: 1;
+            color: #f15c5c;
+            
+        }
+        nav .social {
+            
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            
+        }
+        nav .social i{
+            
+            height: 40px;
+            width: 40px;
+            border-radius: 50%;
+            display: flex;
+            background-color: #ffc964dd;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 24px rgb(13, 13, 13, 0.1);
+            cursor: pointer;
+            transform: .6s;
+            
+            
+            
+        }
+        nav .social i:hover {
+            background-color: #1e1e1e;
+            color: var(--primary-color);
+            
+            
+        }
+        nav .social:hover i{
+            background-color: #fab536;
+            color: var(--primary-color);
+            
+            
+        }
+        nav .social i:hover {
+            background-color: #f1f1f1;
+            color: var(--primary-color);
+            
+            
+        }
+        
+        
+        #bars{
+            
+            height: 45px;
+            width: 45px;
+            border-radius: 50%;
+            border: 1 solid rgb(13, 13, 13, 0.1);
+            
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 24px rgb(13, 13, 13, 0.1);
+            cursor: pointer;
+            transform: .6s;
+            
+            display: none;
+            
+        }
+        #bars :hover
+        {
+            
+            box-shadow: 0 0 14px rgb(13, 13, 13, 0.1);
+            
+        }
+        nav .nav_btns {
+            
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            
+        }
+       
+        
+        nav .bars {
+            
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            
+        }
+        @media screen and (max-width: 900px) {
+            #bars
+        {
+           
+            display: flex;
+            
+        }
+            nav {
+            
+               
+                position: relative;
+                
+                
+            }
+            nav ul {
+                position: absolute;
+                top: 100%;
+                left:-100;
+            width: 100%;
+            background-color: rgb(215, 255, 210);
+            backdrop-filter: blur(5px);
+             transition: .6s;
+             z-index: 9999;
+                
+            }
+            nav ul li{
+                margin: 0;
+                padding: 25px 0;
+                display: block;   
+            padding-left: 12%;
+            border-bottom: 1px solid var(--primary-color);
+
+                
+            }
+            
+                
+
+                
+            
+            nav .activeNav {
+                
+                
+                left: 0;
+               
+              }
+            }
+              @media screen and (max-width: 768px) {
+                nav .social {
+                
+                
+                   gap: 10px;
+                   
+                  }
+                
+            }
+            @media screen and (max-width: 500px) {
+                nav .social {
+                
+                
+                   display: none;
+                   
+                  }
+              
+            
+        }
+
+

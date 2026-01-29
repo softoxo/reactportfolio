@@ -1,0 +1,127 @@
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+*{
+  font-family:'IBM Plex Sans';
+}
+:root {
+  
+  --secondry-color: #ffbd39;
+}
+
+button
+{
+height: 40px;
+width: 120px;
+border: none;
+font-weight: 600;
+padding: 12px 20px;
+  margin-right: 10px;
+  gap: 20px;
+background-color: var(--secondry-color);
+  border-radius: 5px;
+  cursor: pointer;
+  color: #fff;
+  position: relative;
+  
+}
+section{
+  margin-top: -100px;
+  width: 100%;
+  padding: 80px 5%;
+  display: flex;
+  justify-content: space-between;
+  
+
+}
+.title
+{
+  
+ position: absolute;
+  top: 80px;
+  left: -50px;
+  transform: rotate(270deg);
+  font-weight: 600;
+  color: #1e1e1e;
+  
+  
+
+}
+.title ::after
+{
+  content: "-";
+  position: absolute;
+  
+  
+  bottom: 45%;
+  
+  height: 2px;
+  right: 90px;
+  
+  width: 50px;
+  
+  
+  background-color: #1e1e1e;
+  color: #fff;
+  
+  
+
+}
+.section_header
+{
+    
+    
+    min-height: 270px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+    background-color: #7d7b7b;
+    color: #fff;
+    
+    width: 100%;
+    position: relative;
+}
+.section_header h2
+{
+    
+    
+    font-size: 45px;
+    
+   color: #fff;
+}
+
+.section_header::after
+{
+    
+    
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 100%;
+
+}
+.section_header ul li 
+{
+    
+    
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    
+}
+.section_header a
+{
+    
+    
+    color: #ffbd39;
+    
+}
+
+
+
+
+

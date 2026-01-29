@@ -1,0 +1,141 @@
+.services_wrapper
+                {
+                 display: flex;
+                 flex-direction: column;
+                 gap: 40px;
+                 width: 100%;
+                 align-items: center;
+                } 
+                .services_wrapper h2
+                {
+                 font-size: 30px;
+                }  
+                .services_wrapper p
+                {
+                 font-size: 20px;
+                 width: 60%;
+                } 
+                .services_cards
+                {
+                 
+                 width: 100%;
+                 display: grid;
+                 grid-template-columns: repeat(2, 1fr);
+                 gap: 20px;
+                 padding: 2% 8%;
+
+                }
+                .services_cards .service_card
+                {
+                 margin: 10px 20px;
+                 width: 100%;
+                 background-color: #f7efef;
+                 gap: 20px;
+                 padding: 25px;
+                 display: flex;
+                 flex-direction: column;
+                 align-items: flex-start;
+                 box-shadow:0 5px 24px rgb(131, 131, 131, 0.3);
+
+
+                }
+                .services_cards .service_card h3
+                {
+                 
+                 font-size: 28px;
+
+                }
+                .services_cards .service_card :hover
+                {
+                 
+                 background-color: #c3bfbf;
+
+                }
+                .services_cards .service_card p
+                {
+                 
+                 font-size: 16px;
+
+                }
+                .pricing_cards 
+                {
+                 
+                    width: 50%;
+                    display: grid;
+                    grid-template-columns: repeat(2,1rf);
+                    padding: 0 8%;
+   
+                   }
+                   .pricing_details
+                   {
+                    list-style-type: none;
+                       width: 50%;
+                       box-shadow:0 5px 24px rgb(131, 131, 131, 0.3);
+                       border-radius: 15px;
+                      }
+                      .pricing_cards .card
+                {
+                    width: 100%;
+                    display: flex;
+                   
+                    flex-direction: column;
+                    gap: 20px;
+                    line-height: 0;
+                    box-shadow:0 5px 24px rgb(131, 131, 131, 0.3);
+                    border-radius: 10px;
+   
+                   }
+                   .pricing_cards .card .cardheader
+                   {
+                       width: 100%;
+                       display: flex;
+                      
+                       flex-direction: column;
+                       gap: 20px;
+                       background-color: darkorange;
+                      align-items: center;
+                       justify-content: center;
+                       line-height: 1px;
+                       
+      
+                      }
+                      .pricing_cards .card .cardBody
+                      {
+                          width: 100%;
+                          padding: 20px;
+                          display: flex;
+                          flex-direction: column;
+                          gap: 15px;
+                          
+         
+                         }
+                      .pricing_cards .card .cardBody ul
+                      {
+                        list-style-type: none;
+                        line-height: 1.0px;
+                        text-align: center;
+                       
+                        padding: 20px;
+                          width: 100%;
+                          
+                          
+                          
+         
+                         }
+                         .pricing_cards .card .cardBody ul li
+                      {
+                          width: 100%;
+                          
+                          
+         
+                         }
+                         .pricing_cards .card .cardBody ul li p
+                      {
+                          width: 100%;
+                          display: flex;
+                          align-items: center;
+                          gap: 5px;
+                          
+         
+                         }
+                   

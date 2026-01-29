@@ -1,0 +1,87 @@
+.contacts_wrapper
+                {
+                
+                  height: 450px;
+                 background-color: #1e1e1e;
+                 color: #fff;
+                 padding: 50px;
+                 display: flex;
+                 align-items: center;
+                 justify-content: center;
+                 flex-direction: column;
+                 text-align: center;
+                 gap: 25px;
+                 width: 100%;
+    
+                
+                }  
+                .contacts_wrapper h2
+                {
+                
+                 
+                 font-size: 42px;
+    
+                
+                }  
+                
+                .contacts_wrapper .contacts_cards
+                {
+                display: grid;
+                 
+                 width: 100%;
+                 grid-template-columns: repeat(3, 1fr);
+                 gap: 20px;
+
+    
+                
+                }  
+                .contacts_wrapper .contacts_cards .contacts_card
+                {
+                display: flex;
+                 
+                 flex-direction: column;
+                 align-items: center;
+                 width: 90%;
+                 
+                 gap: 15px;
+                 
+                 
+
+    
+                
+                }  
+                .contacts_wrapper .contacts_cards .contacts_card h5
+                {
+                font-size: 28px;
+                 
+                 
+
+    
+                
+                } 
+                .contacts_wrapper .contacts_cards .contacts_card p
+                {
+                font-size: 18px;
+                font-weight: 600;
+                 
+                 
+
+    
+                
+                } 
+                .contacts_wrapper .contacts_cards .contacts_card i
+                {
+                font-size: 28px;
+                height: 50px;
+                width: 50px;
+                background-color: rgb(242, 185, 41);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: #faf7f7;
+                border-radius: 50%;
+
+
+    
+                
+                }  

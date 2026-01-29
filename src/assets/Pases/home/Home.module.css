@@ -1,0 +1,986 @@
+.header_wrapper
+{
+    display: flex;
+    align-items: center;
+     
+    width: 80%;
+    padding: 40px 10%; 
+     
+       
+      }
+      .header_content
+      { 
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        
+       }
+       .header_content h2
+      { 
+        font-size: 50px;
+        
+       }
+       .header_content span
+      { 
+        color: (--secondry-color);
+       display: block; 
+       }
+       .header_content p
+{
+    padding: 10px 0;
+    font-size: 16px;
+    letter-spacing: .5px;   
+}
+.header_content .social_contact
+{
+    width: 100%;
+   margin-top: 20px;
+  display: flex;
+  align-items: center;  
+  gap: 30px; 
+}
+.header_content .social_contact p
+{
+  font-size: 18px;
+  font-weight: 600px;
+}
+.header_content .social_contact p span
+{
+  display: block;
+  font-weight: 400;
+  font-size: 15px;
+}
+.header_content .header_btns
+{
+    
+  display: flex;
+  align-items: center;
+  width: 40%;
+  gap: 10px;
+  
+  border: none;
+  background-color: var(--secondry-color);
+  border-radius: 5px;
+  cursor: pointer;
+  color: #fff;
+  position: relative;
+}
+       .header_image{
+        position: absolute;
+        width: 40%;
+        top: 50px;
+        right: 30px;
+        
+        
+    
+    }
+       .header_image img{
+        height: 90%;
+        width: 85%;
+        padding: 40px 0;
+        margin-top: 80px;
+        margin-left: 60px;
+    
+    }
+    @media screen and (max-width: 1468px) {
+        .header_wrapper
+        {
+            display: flex;
+            align-items: center;
+             
+            width: 100%;
+            padding: 50px 12%; 
+             
+               
+              }
+              .header_image{
+                position: absolute;
+                width: 46%;
+                top: 45px;
+                right: 25px;
+                
+                
+            
+            }
+            .services_cards
+               {
+        
+                  padding: 0 8%;
+                  margin-top: 120px;
+           
+               }
+          .services_cards .service_card
+          {
+            padding: 0 10px;
+            
+             
+               
+              }
+        
+    }
+    .services_cards
+    {
+        width: 100%;
+        display: grid;
+        
+         
+        
+        grid-template-columns:repeat(3,1fr);
+        gap: 50px;
+        padding: 0 8%;
+        margin-top: 80px;
+        
+           
+          }
+          .services_cards .service_card
+          {
+            display: flex;
+            
+            height: 100px;
+             
+            width: 100%;
+            align-items: center;
+            justify-content: space-between;
+            
+            gap: 30px; 
+            border-radius: 10px;
+            box-shadow: 0 0 24px rgba(104, 103, 103, 0.3);
+            background-color: #fff;
+            
+            
+            
+             
+               
+              }
+              .services_cards .service_card i{
+            
+            display: flex;
+            
+            height: 80px;
+             
+            width: 40%;
+            font-size: 22px;
+            align-items: center;
+            justify-content: space-between;
+            
+            gap: 20px; 
+            box-shadow: 0 0 24px rgb(131, 131, 131, 0.1);
+            
+            
+             
+               
+              }
+              /* About */
+              .about_wrapper
+                {
+                  align-items: flex-start;
+                  width: 100%;
+                  gap: 30px;
+                  
+                  
+                 
+                       
+                      }
+                      .about_header
+                {
+                   width: 50%;
+                       
+                      }
+                      .about_wrapper .about_header img
+                      {
+                         width: 100%;
+                             
+                            }
+                            .about_wrapper .about_content
+                      {
+                         width: 50%;
+                         display: flex;
+                         flex-direction: column;
+                         position: relative;
+                         gap: 20px;
+                             
+                            }
+                            .about_wrapper .about_content h2
+                            {
+                              font-size: 22px;
+                                   
+                                  }
+                                  .about_wrapper .social_accounts
+                                  {
+                                    display: grid;
+                                    grid-template-columns: repeat(3,1fr);
+                                    gap: 20px;
+                                    
+                                         
+                                        }
+                                        .about_wrapper .social_accounts .social_accounts_card {
+                                          display: flex;
+                                          align-items: center;
+                                          gap: 20px;
+                                          
+                                          
+                                               
+                                              }
+                                              .about_wrapper .social_accounts .social_accounts_card i {
+                                               
+                                                height: 20px;
+                                          width: 20px;
+                                          background-color: aliceblue;
+                                          justify-content: center;
+                                          border-radius: 50%;
+                                                
+                                                     
+                                                    }
+                                                    .about_wrapper .social_accounts .social_accounts_card {
+                                                      font-size: 20px;
+                                                      width: 50px;
+                                                      
+                                                           
+                                                          }
+                                                       
+                                                        .about_wrapper .social_accounts .social_accounts_card:nth-of-type(1) i{
+                                                          background-color: #ff5b5b;
+                                                          color: #ffffff;
+                                                          
+                                                               
+                                                              }
+                                                              .about_wrapper .social_accounts .social_accounts_card:nth-of-type(2) i{
+                                                                background-color: #b5c8ff;
+                                                                color: #ffffff;
+                                                                
+                                                                     
+                                                                    }
+                                                                    .about_wrapper .social_accounts .social_accounts_card:nth-of-type(3) i{
+                                                                      background-color: #d35bff;
+                                                                      color: #ffffff;
+                                                                      
+                                                                           
+                                                                          }
+   /* skills */
+
+   .skills_wrapper {
+    display: flex;
+    align-items: flex-start;
+    gap: 50px;justify-content: space-between;
+    }
+    .skills_wrapper .skills_header{
+      display: flex;
+      width: 50%;
+      flex-direction: column;
+      gap: 20px;
+      position: relative;
+      }
+      .skills_wrapper .skills_header h2{
+        font-size: 50px;
+        }
+        .skills_wrapper .skills_header p{
+          font-size: 16px;
+          }
+          .skills_wrapper .skills_header .skills_container{
+            width: 100%;
+            
+            }
+            .skills_wrapper .skills_header .skills_container .skills_lines{
+             display: flex;
+             flex-direction: column;
+             gap: 20px;
+             width: 100%;
+              
+              }
+              .skills_wrapper .skills_header .skills_container .skills_lines .skills_line{
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+                width: 100%;
+                 
+                 }
+                 .skills_wrapper .skills_header .skills_container .skills_lines .skills_line_progress{
+                  width: 100%;
+                  display: flex;
+                 justify-content: space-between;
+                 align-items: center; 
+                 
+                  margin-bottom: 10px;
+                   
+                   }
+                   .skills_wrapper .skills_header .skills_container .skills_lines .skills_line .line{
+                    width: 100%;
+                    height: 10px;
+                    background-color: #a9b1b1;
+                    position: relative;
+                     
+                     }
+                     .skills_wrapper .skills_header .skills_container .skills_lines .skills_line .line::after{
+                      content: "";
+                      position: absolute;
+                      top: 0;
+                      left: 0;
+                      width: 80%;
+                      height: 100%;
+                      background-color: rgb(246, 182, 105);
+                       
+                       }
+                       .skills_wrapper .skills_header .skills_container .skills_lines .skills_line:nth-of-type(1) .line::after{
+                        width: 80%;
+                         }
+                         .skills_wrapper .skills_header .skills_container .skills_lines .skills_line:nth-of-type(2) .line::after{
+                          width: 72%;
+                         }
+                         .skills_wrapper .skills_header .skills_container .skills_lines .skills_line:nth-of-type(3) .line::after{
+                          width: 68%;
+                         }
+                         .skills_wrapper .skills_cards{
+                          padding: 20px 1px;
+        
+        width: 50%;
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        gap: 20px;
+        }
+        .skills_wrapper .skills_cards .skills_card{
+        
+          padding: 40px 20px;
+          display: flex;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 15px;
+          width: 100%;
+         
+          border: 1px solid rgb(131, 131, 131, 0.3);
+          background-color: #fff;
+          border-radius: 5px;
+          box-shadow:0 5px 24px rgb(131, 131, 131, 0.2);
+          z-index: 1;
+          overflow: hidden;
+          position: relative;
+          }
+
+          .skills_wrapper .skills_cards .skills_card:nth-of-type(2){
+        margin-bottom: 30px;
+            
+            }
+            .skills_wrapper .skills_cards .skills_card:nth-of-type(3){
+              margin-top: 30px;
+            
+            }
+            .skills_wrapper .skills_cards .skills_card::after{
+        
+             
+             background-color: #fff;
+             box-shadow:0 5px 24px rgb(131, 131, 131, 0.2);
+             position: relative;
+             background-color: #1e1e1e;
+             border-radius: 50%;
+              }
+              .skills_wrapper .skills_cards .skills_card::after{
+        
+             
+                content: '';
+                position: absolute;
+                top: -20%;
+                
+                right: -20px;
+                height: 150px;
+                width: 150px;
+                
+                background-color: #1e1e1e;
+                border-radius: 50%;
+                z-index: 1;
+                
+                 }
+            .skills_wrapper .skills_cards .skills_card img{
+              height: 60px;
+              width: 60px;
+              padding: 8px;
+              background-color: #1e1e1e;
+              filter: invert(100%);
+
+            
+            }
+            .project_wrapper
+            {
+              
+              width: 100%;
+             display: flex;
+             flex-direction: column;
+             gap: 20px;
+             position: relative;
+
+            
+            }
+            .project_wrapper .project_cards
+            {
+              
+             width: 100%;
+             display: grid;
+             grid-template-columns: repeat(4,1fr);
+             gap: 20px;
+
+            
+            }
+            
+             .project_wrapper .project_cards .project_card
+            {
+              
+             width: 100%;
+             position: relative;
+             overflow: hidden;
+             }
+             .project_wrapper .project_cards .project_card:nth-of-type(1)
+            {
+              
+             grid-column-start: 1;
+             grid-column-end: 3;
+             }
+             .project_wrapper .project_cards .project_card:nth-of-type(6)
+            {
+              
+             grid-column-start: 3;
+             grid-column-end: 5;
+             }
+            .project_wrapper .project_cards img
+            {
+              width: 100%;
+            }
+            .project_wrapper h2
+            {
+              
+             font-size: 30px;
+
+            
+            }
+            .project_wrapper .project_cards .project_card .project_information
+            {
+              
+             position: absolute;
+             bottom: 0;
+             left: 0;
+             width: 100%;
+             background-color: #666464;
+             padding: 10px;
+             padding: 20px 30px;
+             color: #fff;
+             transform: .6s;
+             }
+             .project_wrapper .project_cards .project_card::after
+            {
+              
+             position: relative;
+             bottom: 0;
+             left: 0;
+             width: 100%;
+             background-color: #1e1e1e;
+             padding: 10px;
+             padding: 20px 30px;
+             color: #fff;
+             }
+             .brands_wrapper
+             {
+              
+              display: flex;
+              flex-direction: column;
+              gap: 20px;
+ 
+             
+             }
+             .brands_wrapper .brands
+             {
+              
+              display: flex;
+             
+              flex-wrap: wrap;
+              gap: 20px;
+ 
+             
+             }
+             .brands_wrapper p
+             {
+              
+              width: 60%;
+ 
+             
+             }
+             .brands_wrapper .brands img
+             {
+              
+              white-space: 100%;
+              height: 100%;
+              gap: 20px;
+ 
+             
+             }
+             /* testimonials */
+             
+             .testimonials_wrapper
+             {
+              
+             width: 100%;
+           
+            
+ 
+             
+             }
+             .testimonials_container
+             {
+              
+             display: flex;
+            flex-direction: row;
+            gap: 50px;
+            margin-top: 50px;
+           
+            
+ 
+             
+             }
+             .testimonials_container .testimonial_image
+             {
+             
+              
+              width: 50%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              
+              
+ 
+             
+             }
+             .testimonials_container .testimonial_image img
+             {
+             
+              display: flex;
+              width: 90%;
+ 
+             
+             }
+             .testimonials_container .testimonials_info
+             {
+              margin-left: -300px;
+              
+              width: 90%;
+              padding: 20px;
+              display: flex;
+              box-shadow:0 5px 24px rgb(131, 131, 131, 0.3);
+              align-items: center;
+              justify-content: center;
+             
+             }
+             .testimonials_container .testimonials_info p
+             {
+              
+              font-size: 18px;
+ 
+             
+             }
+.testimonials_profile 
+             {
+              
+              display: flex;
+              flex-direction: column;
+              margin-top: 50px;
+              
+ 
+             
+             }
+             .testimonials_profile h5
+             {
+              
+             font-size: 18px;
+ 
+             
+             }
+.swiper
+             {
+              
+              width: 45% !important;
+ 
+             
+             }
+             .contacts_wrapper
+                {
+                
+                 
+                 width: 100%;
+                 margin: 0 auto;
+                 height: 500px;
+                 background-color: #1e1e1e;
+                 color: #fff;
+                 padding: 50px;
+                 display: flex;
+                 align-items: center;
+                 justify-content: center;
+                 flex-direction: column;
+                 text-align: center;
+                 gap: 25px;
+    
+                
+                }  
+                .contacts_wrapper h2
+                {
+                
+                 margin-top: -100px;
+                 font-size: 42px;
+    
+                
+                }  
+                
+                .contacts_wrapper .contacts_cards
+                {
+                display: grid;
+                 
+                 width: 100%;
+                 grid-template-columns: repeat(3, 1fr);
+                 gap: 20px;
+
+    
+                
+                }  
+                .contacts_cards .contacts_card
+                {
+                  width: 100%;
+                display: flex;
+                 
+                 flex-direction: column;
+                 
+                 gap: 15px;
+                 background-color: rgb(246, 182, 105);
+                 
+
+    
+                
+                }  
+                .contacts_wrapper .contacts_cards .contacts_card
+                {
+                font-size: 28px;
+                height: 40px;
+                width: 60%;
+                align-items: center;
+
+
+    
+                
+                }  
+                .contacts_wrapper .contacts_cards .contacts_card i
+                {
+                font-size: 22px;
+                height: 60px;
+                width: 30%;
+                align-items: center;
+                border-radius: 50%;
+
+
+    
+                
+                }  
+            
+            
+
+
+         /* responsive quries */
+        @media screen and (max-width: 1468px) {
+          .testimonials_container .testimonial_image img
+             {
+             
+             
+              width: 80%;
+ 
+             
+             }
+
+                
+                    }
+                      @media screen and (max-width: 1300px) {
+                        .about_wrapper
+                        {
+                             
+                          display: flex;
+                          align-items: center;
+                          gap: 50px;
+                          margin: 80px 0;    
+                               
+                              }
+                              .skills_wrapper .skills_header {
+                                width: 40%;
+                                
+                                 
+                                 }
+                                 .skills_wrapper .skills_header h2 {
+                                 font-size: 35px;
+                                  
+                                   
+                                   }
+                                 .skills_wrapper .skills_cards {
+                                  width:60%;
+                                  
+                                   
+                                   }
+                                   .testimonials_container .testimonials_info
+             {
+              margin-left: -50px;
+              
+             
+              margin-top: 80px;
+              margin-bottom: 50px;
+             
+             }
+                            }
+                              @media screen and (max-width: 1100px) {
+                               
+                                .header image
+                      {
+                         width: 100%;
+                             
+                            }
+                               
+                                .about_wrapper .social_accounts
+                                  {
+                                    display: grid;
+                                    grid-template-columns: repeat(3,1fr);
+                                    gap: 20px;
+                                    
+                                         
+                                        }
+                                        .Header_content h2
+                                        {
+                                             
+                                          font-size: 30px;  
+                                               
+                                              }
+                                              .header_wrapper::before
+                                              {
+                                                   
+                                                 font-size: 7rem;
+                                                     
+                                                    }
+                                                    .about_wrapper .social_accounts
+                                              {
+                                                   
+                                                 grid-template-columns: repeat(2,1fr);
+                                                     
+                                                    }
+                                                    .about_wrapper
+                {
+                  
+                  gap: 60px;
+                  
+                  
+                 
+                       
+                      }
+                      .about_wrapper .about_content
+                      {
+                         width: 50%;
+                         display: flex;
+                         flex-direction: column;
+                         position: relative;
+                         gap: 20px;
+                             
+                            }
+                            .about_wrapper .about_content h2
+                            {
+                              font-size: 22px;
+                                   
+                                  }
+                                  .skills_wrapper {
+                                    flex-direction: column;
+                                    }
+                                    .skills_wrapper .skills_header {
+                                     width: 100%;
+                                      }
+                                      .skills_wrapper .skills_cards {
+                                        
+                                        width:100%;
+                                        
+                                         
+                                         }
+                                         .project_wrapper .project_cards
+            {
+              
+              grid-template-columns: repeat(3,1fr);
+             }
+             .project_wrapper .project_cards .project_card:nth-of-type(1)
+            {
+              
+             grid-column-start: 1;
+             grid-column-end: 3;
+             }
+             .project_wrapper .project_cards .project_card:nth-of-type(6)
+            {
+              
+             grid-column-start: 1;
+             grid-column-end: 4;
+             }
+             .testimonials_container .testimonials_info
+             {
+              margin-left: -50px;
+              
+             
+              margin-top: 80px;
+              margin-bottom: 50px;
+             
+             }
+                                       
+                                      }
+                                      @media screen and (max-width: 900px) {
+                                        .about_wrapper
+                                        {
+                                             
+                                          
+                                          flex-direction: column;
+                                            
+                                               
+                                              }
+                                              .about_wrapper .about_content
+                            {
+                              width: 100%;
+                                   
+                                  }
+                                  .about_wrapper .about_header
+                            {
+                              width: 70%;
+                                   
+                                  }
+                                  .skills_wrapper {
+                                    flex-direction: column;
+                                    }
+                                    .skills_wrapper .skills_header {
+                                     width: 100%;
+                                      }
+                                      .testimonials_container 
+             {
+             
+             
+             flex-direction: column;
+ 
+             
+             }
+             .testimonials_container .testimonials_info
+             {
+              margin-left: -50px;
+              
+             
+              margin-top: 80px;
+              margin-bottom: 50px;
+             
+             }
+             .testimonials_container .testimonial_image img
+             {
+             
+              display: flex;
+              width: 90%;
+ 
+             
+             }
+                                            }
+                                            @media screen and (max-width: 768px) {
+                                              .header_image
+                                              {
+                                                   
+                                                
+                                                width: 70%;
+                                                  
+                                                     
+                                                    }
+                                                    .header_content h2
+                                              {
+                                                   
+                                                
+                                               font-size: 50px;
+                                                  
+                                                     
+                                                    }
+                                                    .header_wrapper::after
+                                              {
+                                                   
+                                                
+                                              display: none;
+                                                  
+                                                     
+                                                    }
+                                                    .project_wrapper .project_cards
+            {
+              
+              grid-template-columns: repeat(2,1fr);
+             }
+             .project_wrapper .project_cards .project_card:nth-of-type(1)
+            {
+              
+             grid-column-start: 1;
+             grid-column-end: 3;
+             }
+             .project_wrapper .project_cards .project_card:nth-of-type(1)
+            {
+              
+              
+                grid-column-start: 1;
+                grid-column-end: 2;
+                }    
+                .testimonials_container 
+                {
+                
+                
+                flex-direction: column;
+    
+                
+                }
+                .testimonials_container .testimonials_info
+                {
+                 
+                 
+                
+                 width: 100%;
+                
+                }
+                .testimonials_container .testimonial_image img
+                {
+                
+                 
+                 width: 100%;
+    
+                
+                }                         
+                                                   
+                                                  }
+                                      @media screen and (max-width: 1300px) {
+                                        .header_content h2
+                                        {
+                                             
+                                          font-size: 40px;  
+                                               
+                                              }
+                                              .header_wrapper ::after
+                                        {
+                                             
+                                          width: 75%; 
+                                               
+                                              }
+                                              .services_cards
+                                        {
+                                             
+                                         grid-template-columns: repeat(2,1fr);
+                                               
+                                              }
+                                              .services_cards .service_card:nth-of-type(1) i
+                                        {
+                                             
+                                         grid-template-columns: repeat(2,1fr);
+                                               
+                                              }
+                                            }
+
+    
+      
+
+
+
+
+
+
+
+    
+
+
+
+
+
